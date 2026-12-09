@@ -1,0 +1,8 @@
+Model,Metric,Validation Score
+Logistic Regression,Accuracy,0.755
+Decision Tree,Accuracy,0.7375
+Random Forest,Accuracy,0.7525
+XGBoost,Accuracy,0.7475
+Linear Regression,R2,-0.0255704888472037
+Ridge,R2,-0.02547593145729876
+Lasso,R2,-0.01585111790488125
